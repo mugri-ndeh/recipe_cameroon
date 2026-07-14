@@ -44,7 +44,7 @@ class AppTypography {
   static TextStyle titleLarge = TextStyle(
     fontFamily: _primaryFont,
     fontSize: 22.sp,
-    fontWeight: FontWeight.w500,
+    fontWeight: FontWeight.bold,
     letterSpacing: 0.0,
   );
 
