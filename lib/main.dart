@@ -24,7 +24,6 @@ class MyApp extends StatelessWidget {
           title: 'Fwayé',
           theme: AppTheme.lightTheme,
           darkTheme: AppTheme.darkTheme,
-
           themeAnimationDuration: const Duration(milliseconds: 600),
           themeAnimationCurve: Curves.easeInOutCubic,
           routerDelegate: getIt<AppRouter>().delegate(),

@@ -77,6 +77,9 @@ class $AssetsIconsGen {
   /// File path: assets/icons/Filter.svg
   String get filter => 'assets/icons/Filter.svg';
 
+  /// File path: assets/icons/Google.svg
+  String get google => 'assets/icons/Google.svg';
+
   /// File path: assets/icons/Heart.svg
   String get heart => 'assets/icons/Heart.svg';
 
@@ -126,6 +129,12 @@ class $AssetsIconsGen {
   /// File path: assets/icons/close.svg
   String get close => 'assets/icons/close.svg';
 
+  /// File path: assets/icons/eye-off.svg
+  String get eyeOff => 'assets/icons/eye-off.svg';
+
+  /// File path: assets/icons/eye-show.svg
+  String get eyeShow => 'assets/icons/eye-show.svg';
+
   /// File path: assets/icons/search.svg
   String get search => 'assets/icons/search.svg';
 
@@ -137,6 +146,7 @@ class $AssetsIconsGen {
     dragIcon,
     edit,
     filter,
+    google,
     heart,
     home,
     image,
@@ -153,6 +163,8 @@ class $AssetsIconsGen {
     check,
     closeCircle,
     close,
+    eyeOff,
+    eyeShow,
     search,
     share41,
   ];

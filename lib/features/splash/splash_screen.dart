@@ -1,9 +1,11 @@
 import 'package:auto_route/annotations.dart';
+import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 
 import '../../core/constants/colors.dart';
 import '../../core/constants/sizes.dart';
+import '../../core/navigation/routes.gr.dart';
 import '../../core/theme/typography.dart';
 import '../../gen/assets.gen.dart';
 
@@ -20,7 +22,7 @@ class SplashScreen extends StatelessWidget {
               [
                     Assets.images.onboarding.image(),
                     Text("Start Cooking", style: AppTypography.titleLarge),
-                    const SizedBox(height: AppSizes.md),
+                    SizedBox(height: AppSizes.md),
                     Text(
                       "Let's Join our community\n to cook better food",
                       textAlign: .center,
@@ -30,9 +32,11 @@ class SplashScreen extends StatelessWidget {
                     ),
                     const Spacer(),
                     Padding(
-                      padding: const .symmetric(horizontal: AppSizes.lg),
+                      padding: .symmetric(horizontal: AppSizes.lg),
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          context.router.replace(const LoginRoute());
+                        },
                         child: const Text('Get Started'),
                       ),
                     ),

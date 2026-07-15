@@ -1,23 +1,25 @@
+import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
+
 class AppSizes {
   AppSizes._();
 
   // --- Padding & Margins ---
-  static const double xs = 4.0;
-  static const double sm = 8.0;
-  static const double md = 16.0; // Standard default spacing
-  static const double lg = 24.0;
-  static const double xl = 32.0;
-  static const double xxl = 48.0;
+  static double xs = 4.h;
+  static double sm = 8.h;
+  static double md = 16.h; // Standard default spacing
+  static double lg = 24.h;
+  static double xl = 32.h;
+  static double xxl = 48.h;
 
   // --- Icon Sizes ---
-  static const double iconSm = 16.0;
-  static const double iconMd = 24.0;
-  static const double iconLg = 32.0;
+  static double iconSm = 16.h;
+  static double iconMd = 24.h;
+  static double iconLg = 32.h;
 
   // --- Border Radii ---
-  static const double radiusSm = 4.0;
-  static const double radiusMd = 8.0;
-  static const double radiusLg = 12.0;
-  static const double radiusXl = 16.0;
-  static const double radiusCircular = 999.0;
+  static double radiusSm = 4.h;
+  static double radiusMd = 8.h;
+  static double radiusLg = 12.h;
+  static double radiusXl = 16.h;
+  static double radiusCircular = 999.h;
 }
